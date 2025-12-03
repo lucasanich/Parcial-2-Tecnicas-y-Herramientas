@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Lucas Anich - Parcial 2.sln"
+    "dotnet.defaultSolution": "Parcial-2-Tecnicas-y-Herramientas.sln"
 }
