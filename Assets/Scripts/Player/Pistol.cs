@@ -191,8 +191,8 @@ public class Pistol : MonoBehaviour
 		int needed = magazineSize - currentAmmo;
 		int load = Mathf.Min(needed, reserveAmmo);
 
-		currentAmmo += load;
-		reserveAmmo -= load;
+		currentAmmo = magazineSize;
+		reserveAmmo -= magazineSize;
 
 		uiBullets.UpdateText(currentAmmo, reserveAmmo);
 	}
